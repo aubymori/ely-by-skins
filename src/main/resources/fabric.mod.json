@@ -3,7 +3,7 @@
 	"id": "elybyskins",
 	"version": "${version}",
 	"name": "ely.by skins",
-	"description": "ely.by skins for 1.5.2",
+	"description": "ely.by skins for 1.6.4",
 	"authors": [
 		"aubymori"
 	],
@@ -24,7 +24,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.14.21",
-		"minecraft": "1.5.2",
+		"minecraft": "1.6.4",
 		"osl-entrypoints": ">=0.4.0"
 	}
 }
